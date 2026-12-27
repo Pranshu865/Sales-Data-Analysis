@@ -7,14 +7,17 @@ A beginner-friendly sales analysis project using Python and Pandas.
 - Calculate revenue (quantity × price).
 - Identify the best-selling product by quantity.
 - Find all products tied for highest revenue.
+- Generate and save revenue bar and pie charts.
 
 ## Files
 - `sales_analysis.py`: analysis script
 - `sales_data.csv`: sample sales data
+- `requirements.txt`: Python dependencies
+- `revenue_bar_chart.png` and `revenue_pie_chart.png`: generated charts
 
 ## Run locally
 ```bash
-python -m pip install pandas
+python -m pip install -r requirements.txt
 python sales_analysis.py
 ```
 ## Visualizations
