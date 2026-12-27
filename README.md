@@ -17,6 +17,13 @@ A beginner-friendly sales analysis project using Python and Pandas.
 python -m pip install pandas
 python sales_analysis.py
 ```
+## Visualizations
+
+### Revenue by Product
+![Revenue Bar Chart](revenue_bar_chart.png)
+
+### Revenue Contribution by Product
+![Revenue Pie Chart](revenue_pie_chart.png)
 
 ## Results
 - Total revenue: ₹12,75,000
